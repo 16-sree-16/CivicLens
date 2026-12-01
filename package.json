@@ -1,0 +1,11 @@
+{
+  "name": "civiclens-mern",
+  "version": "2.0.0",
+  "description": "CivicLens Full-Stack MERN Application (MongoDB, Express, React, Node.js)",
+  "scripts": {
+    "install:all": "cd server && npm install && cd ../frontend && npm install",
+    "build": "cd frontend && npm run build",
+    "start": "cd server && node server.js",
+    "build-and-run": "npm run build && npm start"
+  }
+}
